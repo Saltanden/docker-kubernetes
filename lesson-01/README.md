@@ -38,7 +38,9 @@ f38ab974bc2d   nginx     "/docker-entrypoint.…"   3 minutes ago   Up 3 minutes
 709484204a05   nginx     "/docker-entrypoint.…"   3 minutes ago   Up 3 minutes   80/tcp    vigorous_moore
 
 \## Зупинка
+
 docker stop $(docker ps -q)
+
 fc448306ca9b
 adf79a0111bb
 09dc8cd0a8a8
