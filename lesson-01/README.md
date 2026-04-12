@@ -20,6 +20,7 @@ docker run -d -p 8080:80 nginx
 
 
 \## Запустити 10 контейнерів з образом `nginx
+
 for ($i=1; $i -le 10; $i++) { docker run -d nginx }
 
 \## Результат
